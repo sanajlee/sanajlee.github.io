@@ -39,7 +39,7 @@ description: Gλ, favorite birds, and tiny computers — the other side of my li
             <img src="{{ '/assets/img/birds-2.jpeg' | relative_url }}" alt="Second birdwatching photo" loading="lazy" onerror="this.hidden=true">
           </div>
         </div>
-        <div class="sideb-photo-file__caption"><strong id="sideb-birds-title">02 / BIRDWATCHING</strong><span>FAVORITES: <span lang="ko">박새, 유리딱새, 직박구리</span></span></div>
+        <div class="sideb-photo-file__caption"><strong id="sideb-birds-title">02 / BIRDWATCHING</strong><span>FAVORITES: <span lang="ko">Asian Tit, Red-flanked Bluetail, Brown-eared Bulbul</span></span></div>
       </section>
 
       <section class="sideb-photo-file sideb-photo-file--retro" id="retrocomputing" aria-labelledby="sideb-retro-title">
@@ -48,7 +48,7 @@ description: Gλ, favorite birds, and tiny computers — the other side of my li
           <span class="sideb-photo-file__empty" aria-hidden="true"><span>▣</span><span>ADD DEVICE PHOTO</span></span>
           <img src="{{ '/assets/img/tiny-devices.jpeg' | relative_url }}" alt="Retrocomputing and tiny devices" loading="lazy" onerror="this.hidden=true">
         </div>
-        <div class="sideb-photo-file__caption"><strong id="sideb-retro-title">03 / RETROCOMPUTING</strong><span>CARDPUTER · CYD · TINY WORLDS</span></div>
+        <div class="sideb-photo-file__caption"><strong id="sideb-retro-title">03 / RETROCOMPUTING</strong><span>CARDPUTER, CYD, Stick S3, TINY WORLDS</span></div>
       </section>
 
       <span class="sideb-desktop-footnote">THE OTHER SIDE OF THE RECORD ✳</span>
